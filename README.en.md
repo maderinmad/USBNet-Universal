@@ -6,6 +6,17 @@ USBNet shares a Windows PC’s internet connection with an Android phone over a 
 
 **[Download 4.2 Stable][exe4]** · [Try 5.0 Beta 1][exe5] · [Troubleshooting](#en-help)
 
+## USBNet 5.0 Beta 1 screenshots
+
+Select your phone in the **Windows panel** and monitor connection status and transfer speeds in the **Android app**.
+
+<p align="center">
+  <a href="docs/screenshots/windows-en.png"><img src="docs/screenshots/windows-en.png" width="67%" alt="Windows panel showing the connected OPPO phone, Android version and USB connection checks"></a>
+  <a href="docs/screenshots/android-en.png"><img src="docs/screenshots/android-en.png" width="29.1%" alt="Android app showing VPN status, download and upload speeds, and the automatic compatibility setting"></a>
+</p>
+
+*Captured in a test environment with simulated device and traffic data. Select an image to view it at full size.*
+
 ## Which version should I choose?
 
 | | [4.2 Stable][rel4] | [5.0 Universal Beta 1][rel5] |

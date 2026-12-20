@@ -6,6 +6,17 @@ USBNet, Windows bilgisayarının internetini USB kablosuyla Android telefona akt
 
 **[4.2 Kararlı sürümü indir][exe4]** · [5.0 Beta 1’i dene][exe5] · [Sorun giderme](#tr-help)
 
+## USBNet 5.0 Beta 1 ekran görüntüleri
+
+**Windows paneli** üzerinden telefonu seçebilir, **Android uygulamasında** bağlantı durumunu ve anlık aktarım hızlarını izleyebilirsin.
+
+<p align="center">
+  <a href="docs/screenshots/windows-tr.png"><img src="docs/screenshots/windows-tr.png" width="67%" alt="Windows panelinde bağlı OPPO telefonu, Android sürümü ve USB bağlantı denetimi"></a>
+  <a href="docs/screenshots/android-tr.png"><img src="docs/screenshots/android-tr.png" width="29.1%" alt="Android uygulamasında VPN durumu, indirme ve yükleme hızları ve otomatik uyumluluk ayarı"></a>
+</p>
+
+*Görüntüler test ortamında örnek cihaz ve trafik verileriyle alındı. Tam boy görmek için görsele tıkla.*
+
 ## Hangi sürümü seçmeliyim?
 
 | | [4.2 Kararlı][rel4] | [5.0 Universal Beta 1][rel5] |
