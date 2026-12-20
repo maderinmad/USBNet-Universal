@@ -1,0 +1,18 @@
+USBNet 4.2 • Kararlı sürüm
+OPPO Reno 3 CPH2043, Android 12 / ColorOS 12.1 üzerinde kullanıcı tarafından doğrulanan sürüm. Telefonda USBNet 4, Windows'ta USBNet 4.2 görünür. İki dosya önceki paketlerle birebir aynıdır.
+Windows 10/11 x64, .NET Framework 4.7.2 veya sonrası, veri aktarabilen kablo ve ADB sürücüsü gerekir. Windows yardımcısı ve kurulum programı yayıncı sertifikasıyla imzalanmamıştır.
+
+İlk kurulum
+Bilgisayarın interneti açık olsun. Diğer USB Android cihazlarını çıkar. Telefonda USB hata ayıklamayı aç, kilidi kaldır, gerekirse dosya aktarımını seç. Sadece güvendiğin bilgisayara izin ver. Mevcut VPN varsa durdur. Kurulumu çalıştır. Telefonda USB hata ayıklama, uygulama kurulumu ve VPN isteği çıktığında onayla. Bu işlemler kullanıcı onayı gerektirir. Telefonun üretici sürücüsünü ayrıca yüklemen gerekebilir.
+Başarısız eşleştirmeyi tekrarlamak için aynı kurucuyu tekrar aç. V4 klasöründeki Kur.cmd de eşleştirme yapar ve otomatik başlangıcı etkinleştirir. Mevcut telefonun seri numarası telefon.txt içinde yerel tutulur. Bu dosyayı paylaşma. Paket cihaz bilgisi içermez.
+
+Günlük kullanım
+Windows yardımcısı oturum açıldığında çalışır. Kablo takıldığında eşleştirilmiş telefonu bekler. Zaten açıksa masaüstündeki USBNet 4 kısayolu üzerinden yeniden bağlantı isteyebilirsin. Saatin yanındaki simgeyi sağ tıklayarak kapatabilirsin. Windows'un otomatik başlatmasını kapatmak için OtomatikKapat.cmd dosyasını çalıştır. Baslat.cmd yeniden başlatır. Durdur.cmd mevcut oturumu durdurur.
+Otomatik uyumluluk açık, Google uygulamalarına özel kapalı önerilir. VPN / CONNECTED ve Durum42.txt içinde “Telefon tünele bağlandı” kayıtlarını kontrol et. Sınırsız ağ bilgisi hayır olabilir. Mobil veri kullanımını engellemek için mobil veriyi kapalı tut. Kablo çıkınca VPN kapanabilir. Trafik güvendiğin bilgisayar ve varsayılan 8.8.8.8 DNS sunucusu üzerinden IPv4 kullanır. Test düğmesi Google sunucularına istek gönderir.
+Kaldırmak için OtomatikKapat.cmd çalıştır, masaüstü kısayolunu ve telefonda USBNet 4 uygulamasını kaldır. Gerekirse V4 klasörünü kaldır. platform-tools klasörü başka sürümlerle paylaşılabilir. USB hata ayıklamayı kapatırsan otomatik bağlantı da durur.
+
+Bileşenler
+Gnirehtet 2.5.1, Genymobile ve katkıda bulunanlar, Apache 2.0. Android istemcisi USBNet için değiştirilmiştir. Lisans LICENSE dosyasındadır.
+https://github.com/Genymobile/gnirehtet/releases/tag/v2.5.1
+Android Platform Tools 37.0.3 Windows ADB dosyaları. Bildirimler platform-tools klasöründe NOTICE.txt içindedir.
+https://developer.android.com/tools/releases/platform-tools
