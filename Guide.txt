@@ -1,0 +1,38 @@
+USBNet 5.0 Universal    •    Türkçe / English
+
+TÜRKÇE
+
+1. Windows 10/11 x64, .NET Framework 4.7.2+, internet bağlantısı ve USB veri kablosu kullan. Android 10 ve sonrasına yönelik deneysel sürümdür. Tüm üreticilerde çalışacağı garanti değildir.
+2. Telefonun geliştirici seçeneklerinde USB hata ayıklamayı aç. Ekran kilidini kaldır, kabloyu tak, gerekirse dosya aktarımını seç. USB hata ayıklamayı yalnızca kendi güvendiğin bilgisayarında onayla.
+3. Windows panelinde modelin ve cihaz kimliğinin son beş karakterini kontrol et. Eşleştir’i seç. Yazılım yalnızca seçtiğin telefona kurulur. Telefonun kurulum ve VPN izinlerini onayla. Android 13 ve sonrasında bildirim izni isteğe bağlıdır.
+4. USBNet 4.2 açıksa geçiş kutusunu işaretle. Bu izin kayıtlı bir telefon takıldığında 4.2 yardımcısının çıkış sinyalini kullanır, dosyalarını ve başlangıç ayarlarını değiştirmez. 4.2 açıkken izin verilmezse 5.0 aktarımı bekler. Başka bir VPN açıksa önce durdur.
+5. Telefonda USBNet 5'i aç. Otomatik uyumluluk başlangıçta açık, Google uygulamalarına özel seçenek kapalıdır. Android 10–12 klasik yöntemi kullanır. Android 13 ve sonrasında bildirimden sonra eski ağ sorgusu yeniden denetlenir. Ağın kotalı görünmesi tek başına hata değildir. Bağlantıyı test et düğmesi yalnızca dokunduğunda Google sunucularına HTTPS istekleri gönderir. Gerçek indirme ve oynatma işlemlerini ayrıca dene.
+6. Diğer telefonları aynı yöntemle eşleştir. Panelde seçip Bağlan düğmesine basarak geçiş yap. Bir telefon interneti kullanırken diğer kayıtlı telefonlar bekler. Yalnızca bir kayıtlı telefon takılıysa program onu otomatik seçer. Birden fazla kayıtlı telefon varsa ve hiçbiri aktif değilse birini seç. Duraklat otomatik geçişi durdurur. Unut yerel eşleştirmeyi kaldırır, APK'yı silmez. Telefonun ADB yetkisini Android geliştirici seçeneklerinden yönet.
+7. Yenile düğmesi cihaz bilgisini tekrar okur. USB aygıt hata kodu 28 eksik sürücü belirtisidir. Aygıt Yöneticisi ile ilgili cihazı doğrula. ADB yetkisi verilmemişse telefonda onayla. Araç üretici sürücüsünü yüklemez. ADB görünmüyorsa kablo, veri aktarım modu, bilgisayar USB portu ve üreticinin Android USB sürücüsünü kontrol et.
+8. Windows pencere kapatma düğmesi paneli saat yanına küçültür. Tamamen durdurmak için Bağlantıyı kes ve çık seç. Windows oturumunda otomatik başlatma için kurulum seçeneği sunulur. USB kesilince otomatik yeniden bağlanma denenir. VPN kapanırsa mobil veri devreye girebilir. Veri tüketmemek için mobil veriyi kapalı tut.
+9. 4.2'ye dönmek için geçiş kutusunu kaldır, USBNet 5'ten çık, USBNet 4 kısayolunu aç. İki sürüm ayrı paket, klasör ve USB soketi kullanır. İkisi de Windows'un ADB sunucusunu kullanır. Aynı Android profilinde tek VPN etkin olabilir.
+10. Windows Ayarlar > Uygulamalar bölümünden yalnızca USBNet 5.0 Universal'ı kaldırabilirsin. Telefon uygulamasını telefon ayarlarından ayrıca kaldır. ADB işlemdeyse bazı araç dosyaları kullanımda kalabilir.
+
+Gizlilik ve ağ
+Eşleştirilen cihazların kimlikleri, modelleri, Android sürümleri ve ayarlar bu Windows hesabında yerel olarak saklanır. Windows paneli bağlı ve yetkilendirilmiş cihazların marka ve modelini okur. VPN, telefonun IPv4 trafiğini USB üzerinden bilgisayara iletir. Varsayılan DNS 8.8.8.8. Yalnız Google modu diğer uygulamaları kapsamaz. Uyumluluk bildirimi Android ağ istatistiklerini etkileyebilir. Panelden klasörü açarak USBNet5.log kaydına erişebilirsin. phones.tsv dosyasını paylaşma. Windows kurucusu ve yardımcı programı yayıncı sertifikasıyla imzalanmamıştır.
+
+ENGLISH
+
+1. Use Windows 10/11 x64, .NET Framework 4.7.2+, an internet connection and a USB data cable. This experimental build targets Android 10 and later. Support depends on the device.
+2. Enable USB debugging in Android Developer options and unlock the phone. Connect the cable and select file transfer if needed. Only authorize a trusted computer.
+3. Check the phone model and last five characters of its ID in the panel. Select Pair and approve installation and VPN access on that phone. Notification permission is optional on Android 13 and later.
+4. If USBNet 4.2 is running, enable the 4.2 switch in the panel. This signals the old helper to exit when a saved phone is present. It preserves 4.2 files and startup settings. Without permission, 5.0 waits for 4.2 to exit. Disconnect other VPNs before use.
+5. Open USBNet 5 on the phone. Automatic compatibility starts enabled. Google apps only starts disabled. Android 10–12 use the classic mode. Android 13+ recheck the legacy network status after the compatibility request. Metered status alone does not mean failure. The Test button sends HTTPS requests to Google servers. Test real downloads and playback separately.
+6. Pair more phones in the same way. Use Connect to switch. Only one phone is active. A single saved phone connects automatically. If several saved phones are present with no active selection, select one. Pause stops automatic switching. Forget removes the local record only. Manage ADB authorization in Android Developer options.
+7. Use Refresh to rescan. Windows code 28 indicates a missing USB driver. Confirm the affected device in Device Manager. If ADB is unauthorized, approve access on the phone. No manufacturer driver is installed by this program. Check your cable, USB mode, port and manufacturer driver if the phone is missing.
+8. Closing the window hides it in the tray. Use Disconnect and exit to stop. Automatic startup is optional during setup. The helper retries interrupted USB connections. Mobile data may take over if the VPN stops. Turn mobile data off to avoid charges.
+9. To return to 4.2, clear the 4.2 checkbox, exit USBNet 5 and open the USBNet 4 shortcut. The packages use separate folders and USB sockets but share the Windows ADB server. Only one Android VPN per profile can be active.
+10. Uninstall USBNet 5.0 Universal in Windows Settings > Apps. Remove the phone app separately in Android settings. An active ADB server may keep some tool files in use.
+
+Privacy and networking
+Phone IDs, models, Android versions and preferences stay in your Windows profile. The panel reads model details from attached authorized phones. IPv4 traffic is relayed via USB to your computer. Default DNS is 8.8.8.8. Google-only mode excludes other apps. Compatibility mode may affect Android traffic statistics. Open the program folder from the panel for USBNet5.log. Keep phones.tsv private. The Windows setup and helper have no publisher signature.
+
+Gnirehtet 2.5.1 • Genymobile and contributors • Apache 2.0 • LICENSE
+Modified client for USBNet 5 Universal. https://github.com/Genymobile/gnirehtet/tree/v2.5.1
+Android Platform Tools 37.0.3 • platform-tools/NOTICE.txt
+https://developer.android.com/tools/releases/platform-tools

@@ -1,0 +1,7 @@
+<!-- USBNet 5: localized labels -->
+<resources>
+    <string name="app_name" translatable="false">USBNet 5</string>
+    <string name="relay_connected">USB aktarımı açık</string>
+    <string name="relay_disconnected">USB bağlantısı bekleniyor</string>
+    <string name="stop_vpn">Durdur</string>
+</resources>

@@ -1,0 +1,11 @@
+USBNet 5.0 Universal
+
+The Android app is based on Gnirehtet v2.5.1 by Genymobile and contributors.
+Copyright (C) 2017 Genymobile. Licensed under the Apache License, Version 2.0.
+https://github.com/Genymobile/gnirehtet/tree/v2.5.1
+
+USBNet modifies the Android package, VPN setup, compatibility checks,
+traffic counters, foreground notifications, connection handling and UI.
+The Windows installer includes the upstream Gnirehtet relay and Android
+Platform Tools ADB runtime files. Android notices are installed under
+platform-tools/NOTICE.txt. No affiliation with Google or Genymobile is implied.
